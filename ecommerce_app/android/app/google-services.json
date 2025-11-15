@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341714800422",
+    "project_id": "my-ecommerce-app-magz",
+    "storage_bucket": "my-ecommerce-app-magz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341714800422:android:5a2d0159ecaec103fcbbe7",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ20Za-ni1ou45h6LLzW2bARKRs6gJRdo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
